@@ -9,7 +9,7 @@ Get the file for your computer from the [latest release](https://github.com/eVal
 | Computer | File |
 | --- | --- |
 | Windows PC (64-bit) | `personal-mcp-windows-x64.exe` |
-| Mac with Apple silicon (M1 or newer) | `personal-mcp-macos-arm64.tar.gz` |
+| Mac with Apple silicon (M1 or newer) | `personal-mcp-macos-arm64.tar` |
 
 Intel Macs are not supported. You also need [Claude Desktop](https://claude.ai/download).
 
@@ -22,12 +22,12 @@ The programs are not code-signed, so your computer warns you the first time. Onl
 **Mac:** put the file in a folder where it can stay, then open Terminal in that folder and run:
 
 ```
-tar -xzf personal-mcp-macos-arm64.tar.gz
+tar -xf personal-mcp-macos-arm64.tar
 xattr -d com.apple.quarantine personal-mcp
 ./personal-mcp
 ```
 
-If `xattr` says "No such xattr", carry on. If macOS still blocks it, open **System Settings > Privacy & Security** and click **Open Anyway**.
+If your browser already unpacked the file, skip the first line. If `xattr` says "No such xattr", carry on. If macOS still blocks it, open **System Settings > Privacy & Security** and click **Open Anyway**.
 
 The setup window then opens. Press **F1** in it for the full user guide.
 
